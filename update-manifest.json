@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
-  "releasedAt": "2026-11-23T08:09:19Z",
-  "notesUrl": "https://github.com/schramm42/condorman-dist/releases/tag/v1.1.0",
-  "assets": [{"platform":"windows/amd64","kind":"installer","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.1.0/condorman-1.1.0-windows-amd64-installer.exe","size":9478536,"sha256":"6eb25fde6bdd456d0d4ec1d6b11e57b44ab7cff904e0d56890346ca50dc27bb6"},{"platform":"linux/amd64","kind":"archive","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.1.0/condorman-1.1.0-linux-amd64.tar.gz","size":7203397,"sha256":"db3df07b15282f99d52d6d6d59b64b2e45be7060a8989229d98fe96237b92e9c"},{"platform":"darwin/arm64","kind":"dmg","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.1.0/condorman-1.1.0-macos-universal.dmg","size":15844642,"sha256":"49944f8604301deb023e438760cf4ef202b3d03b4776a8cea026cb5de61c29d5"},{"platform":"darwin/amd64","kind":"dmg","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.1.0/condorman-1.1.0-macos-universal.dmg","size":15844642,"sha256":"49944f8604301deb023e438760cf4ef202b3d03b4776a8cea026cb5de61c29d5"}]
+  "version": "1.2.0",
+  "releasedAt": "2026-12-01T13:21:52Z",
+  "notesUrl": "https://github.com/schramm42/condorman-dist/releases/tag/v1.2.0",
+  "assets": [{"platform":"windows/amd64","kind":"installer","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.2.0/condorman-1.2.0-windows-amd64-installer.exe","size":9690448,"sha256":"31e52fc1d1c61845214cb5996faa8ec74ecc1e4805622f9d395dcc664043c76a"},{"platform":"linux/amd64","kind":"archive","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.2.0/condorman-1.2.0-linux-amd64.tar.gz","size":7688824,"sha256":"9c4d7962a337b982cc8245248d27a1e637e4f4e4c10630d29a3234882fca671f"},{"platform":"darwin/arm64","kind":"dmg","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.2.0/condorman-1.2.0-macos-universal.dmg","size":16834046,"sha256":"7f141838619665073d31a36a22c3c6c1a87879d03db198c5abaafd80b3e2bdfd"},{"platform":"darwin/amd64","kind":"dmg","url":"https://github.com/schramm42/condorman-dist/releases/download/v1.2.0/condorman-1.2.0-macos-universal.dmg","size":16834046,"sha256":"7f141838619665073d31a36a22c3c6c1a87879d03db198c5abaafd80b3e2bdfd"}]
 }
